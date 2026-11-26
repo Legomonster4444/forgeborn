@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "headers": [
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, immutable" }] },
+    { "source": "/(.*)", "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }] }
+  ],
+  "redirects": [
+    { "source": "/download", "destination": "https://github.com/Legomonster4444/forgeborn/releases/latest/download/Forgeborn-Windows.zip", "permanent": false }
+  ]
+}
