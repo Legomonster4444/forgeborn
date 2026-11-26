@@ -87,7 +87,7 @@ h3 { margin: 0 0 6px; font-size: 19px; }
 .section-lede { color: var(--muted); max-width: 720px; margin: 0 0 40px; font-size: 17px; }
 .small { color: var(--muted); font-size: 13.5px; }
 
-.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
 .feature { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; transition: border-color .2s, transform .2s; }
 .feature:hover { border-color: #5a4630; transform: translateY(-3px); }
 .feature p { color: var(--muted); margin: 0; }
