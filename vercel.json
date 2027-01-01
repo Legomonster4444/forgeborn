@@ -1,7 +1,16 @@
 {
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node get-game.mjs",
+  "outputDirectory": ".",
   "cleanUrls": true,
   "headers": [
     { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, immutable" }] },
+    { "source": "/game/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/game/(.*)\\.data\\.br", "headers": [{ "key": "Content-Encoding", "value": "br" }, { "key": "Content-Type", "value": "application/octet-stream" }] },
+    { "source": "/game/(.*)\\.js\\.br", "headers": [{ "key": "Content-Encoding", "value": "br" }, { "key": "Content-Type", "value": "application/javascript" }] },
+    { "source": "/game/(.*)\\.wasm\\.br", "headers": [{ "key": "Content-Encoding", "value": "br" }, { "key": "Content-Type", "value": "application/wasm" }] },
+    { "source": "/game/(.*)\\.json\\.br", "headers": [{ "key": "Content-Encoding", "value": "br" }, { "key": "Content-Type", "value": "application/json" }] },
     { "source": "/(.*)", "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }] }
   ],
   "redirects": [

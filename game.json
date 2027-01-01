@@ -1,0 +1,10 @@
+{
+  "version": "3.4.0",
+  "files": {
+    "Web.loader.js": "8d23b4f235501c60bb961557dae6882816945f51226b0910ce206693a263e1f3",
+    "Web.framework.js.br": "502fa94d58f84ce5ee5a5751efdf37e783f4aff504befe8781fa767ad80d9614",
+    "Web.wasm.br": "5c4272ebe31a4257ac38dd7b5ffa45e41a004a558dad3a65b28a93c35d28e3a6",
+    "Web.data.br": "6c6a28879d656fc882e69a65aec9bc07e5e4185b5b193b870c8a97321686b657",
+    "Web.shaders.json.br": "de47082e206417ac526c39c8badcb9caf3bfb0d12bfba62033a203baa63615af"
+  }
+}

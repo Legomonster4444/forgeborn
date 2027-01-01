@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Play Forgeborn in your browser</title>
+  <meta name="description" content="Play the Forgeborn tutorial and fight duels right in your browser. Nothing to install.">
+  <meta name="theme-color" content="#0c0b0a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Play Forgeborn in your browser">
+  <meta property="og:description" content="The tutorial and duels, right here. Nothing to install.">
+  <meta property="og:image" content="/assets/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/play.css">
+</head>
+<body>
+  <canvas id="unity-canvas" tabindex="-1" aria-label="Forgeborn"></canvas>
+
+  <main id="cover">
+    <div class="box">
+      <a class="back" href="/">&larr; Forgeborn</a>
+      <h1>Play in your browser</h1>
+      <p class="what">Learn to fight in the tutorial, then win a duel. Nothing to install.</p>
+
+      <div id="start">
+        <div class="row">
+          <button id="go" class="primary">Play now</button>
+          <button id="full">Play full screen</button>
+        </div>
+        <p class="meta">Loads about <b id="size">49 MB</b> the first time. You need a mouse and keyboard, or a controller.</p>
+      </div>
+
+      <div id="loading" hidden>
+        <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Loading"><i id="fill"></i></div>
+        <p class="meta" id="say" aria-live="polite">Loading the castle</p>
+      </div>
+
+      <div id="problem" hidden>
+        <p id="why"></p>
+        <div class="row"><button id="again" class="primary">Try again</button><a class="button" href="/#download">Get the whole game</a></div>
+      </div>
+
+      <dl class="keys">
+        <div><dt>WASD</dt><dd>move</dd></div><div><dt>Mouse</dt><dd>aim</dd></div><div><dt>Click</dt><dd>attack</dd></div><div><dt>Space</dt><dd>jump</dd></div>
+        <div><dt>Shift</dt><dd>roll</dd></div><div><dt>Q E R</dt><dd>skills</dd></div><div><dt>Esc</dt><dd>pause</dd></div>
+      </dl>
+      <p class="whole">The whole game has seven maps, missions, a story and friends online. <a href="/#download">Get it for Windows, free</a></p>
+    </div>
+  </main>
+
+  <noscript><p class="noscript">The game needs JavaScript.</p></noscript>
+  <script src="/play.js"></script>
+</body>
+</html>

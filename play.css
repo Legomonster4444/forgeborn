@@ -1,0 +1,47 @@
+/* The page around the browser version: a cover with the start button and the loading bar; afterwards only the game. */
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; background: #0c0b0a; color: #ece6dd; font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+body.playing { overflow: hidden; }
+#unity-canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: 0; background: #0c0b0a; visibility: hidden; }
+.loading #unity-canvas, .playing #unity-canvas { visibility: visible; }
+
+#cover {
+  position: relative; min-height: 100%; display: flex; align-items: center; padding: 32px clamp(20px, 7vw, 120px);
+  background: linear-gradient(90deg, rgba(12,11,10,.95) 0%, rgba(12,11,10,.82) 42%, rgba(12,11,10,.3) 100%), url(/assets/play.jpg) 70% center / cover no-repeat;
+  transition: opacity .5s;
+}
+.gone#cover { opacity: 0; pointer-events: none; }
+.box { width: 100%; max-width: 600px; }
+.back { display: inline-block; color: #b5ab9e; text-decoration: none; margin-bottom: 20px; }
+.back:hover { color: #ece6dd; }
+h1 { font: 800 clamp(34px, 5vw, 56px)/1.08 Cinzel, Georgia, serif; margin: 0 0 12px; color: #ffc983; text-wrap: balance; }
+.what { font-size: 18px; margin: 0 0 30px; color: #d8cfc2; max-width: 46ch; }
+
+.row { display: flex; flex-wrap: wrap; gap: 12px; }
+button, .button {
+  font: 700 18px/1 Inter, system-ui, sans-serif; padding: 18px 26px; border-radius: 12px; border: 1px solid #574c41; background: rgba(20,18,16,.72); color: #ece6dd; cursor: pointer; text-decoration: none;
+}
+button:hover, .button:hover { border-color: #f0a040; }
+.primary { background: linear-gradient(180deg, #ffbe6b, #f0a040 55%, #e07d22); border-color: transparent; color: #1a0f05; padding-inline: 38px; }
+.primary:hover { background: linear-gradient(180deg, #ffcb88, #f5ad55 55%, #e88a30); }
+:focus-visible { outline: 3px solid #ffd59a; outline-offset: 3px; }
+#unity-canvas:focus-visible { outline: 0; }
+.meta { color: #b5ab9e; font-size: 15px; margin: 14px 0 0; }
+.meta b { color: #ece6dd; }
+
+.bar { height: 14px; border-radius: 7px; background: rgba(255,255,255,.1); overflow: hidden; max-width: 480px; }
+.bar i { display: block; height: 100%; width: 0; border-radius: 7px; background: linear-gradient(90deg, #e07d22, #ffbe6b); transition: width .25s; }
+.bar.warm i { animation: warm 1.4s ease-in-out infinite alternate; }
+@keyframes warm { from { opacity: 1; } to { opacity: .55; } }
+#loading .meta { font-variant-numeric: tabular-nums; }
+#why { margin: 0 0 18px; padding: 14px 18px; border-radius: 12px; background: rgba(150,40,25,.35); border: 1px solid #a8523f; max-width: 52ch; }
+
+.keys { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 34px 0 0; padding: 0; }
+.keys div { display: flex; gap: 8px; align-items: center; }
+.keys dt { font-weight: 600; font-size: 14px; padding: 1px 9px; border-radius: 6px; background: #26211c; border: 1px solid #443b32; }
+.keys dd { margin: 0; color: #b5ab9e; }
+.whole { margin: 26px 0 0; color: #b5ab9e; font-size: 15px; }
+.whole a { color: #f0a040; }
+.noscript { position: fixed; bottom: 0; left: 0; right: 0; margin: 0; padding: 14px; text-align: center; background: #7a2f1f; }
+@media (prefers-reduced-motion: reduce) { #cover, .bar i { transition: none; } .bar.warm i { animation: none; } }
