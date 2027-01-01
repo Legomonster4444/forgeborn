@@ -70,6 +70,7 @@ h1 {
 .lede { color: #cfc6ba; max-width: 640px; font-size: 17px; }
 .cta-row { display: flex; gap: 14px; flex-wrap: wrap; margin: 28px 0 12px; scroll-margin-top: 120px; }
 .btn { display: inline-flex; align-items: center; gap: 12px; padding: 16px 26px; border-radius: 12px; font-weight: 700; font-size: 18px; transition: transform .15s, box-shadow .15s, background .15s; }
+.btn[hidden] { display: none; }
 .btn:hover { text-decoration: none; transform: translateY(-2px); }
 .btn-primary { color: #1a0f05; background: linear-gradient(180deg, #ffbe6b, var(--ember) 55%, #e07d22); box-shadow: 0 10px 34px rgba(240,140,50,.35), inset 0 1px 0 rgba(255,255,255,.45); }
 .btn-primary:hover { box-shadow: 0 14px 44px rgba(240,140,50,.5), inset 0 1px 0 rgba(255,255,255,.45); }

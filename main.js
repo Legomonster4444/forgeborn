@@ -3,6 +3,11 @@
   const REPO = "Legomonster4444/forgeborn";
   const meta = document.getElementById("dl-meta");
 
+  // The browser version. Every new player loads about 49 MB from Vercel, which gives 100 GB a month: set this to false to take the button away.
+  const PLAY_IN_BROWSER = true;
+  const touchOnly = matchMedia("(pointer: coarse)").matches && !matchMedia("(any-pointer: fine)").matches;
+  document.getElementById("play-btn").hidden = !PLAY_IN_BROWSER || touchOnly;
+
   const fmtSize = (b) => (b >= 1e9 ? (b / 1e9).toFixed(2) + " GB" : Math.round(b / 1e6) + " MB");
 
   fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { Accept: "application/vnd.github+json" } })
