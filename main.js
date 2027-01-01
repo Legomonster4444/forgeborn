@@ -12,7 +12,7 @@
       if (rel.tag_name) meta.querySelector("[data-ver]").textContent = rel.tag_name.replace(/^v/, "");
       if (asset) {
         meta.querySelector("[data-size]").textContent = fmtSize(asset.size);
-        const total = rel.assets.reduce((n, a) => n + (a.download_count || 0), 0);
+        const total = asset.download_count || 0; // only the game itself, not the list the in-game updater reads
         if (total > 0) meta.querySelector("[data-count]").textContent = " · " + total.toLocaleString() + " downloads";
         document.getElementById("dl-btn").href = asset.browser_download_url;
       }
